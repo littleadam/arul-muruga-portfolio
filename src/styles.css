@@ -945,6 +945,47 @@ button {
   color: var(--ink-2);
 }
 
+.summary-block {
+  margin-top: 0.25rem;
+}
+
+.summary-block h3 {
+  margin: 0 0 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 620;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.summary-list {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.summary-list li {
+  position: relative;
+  padding-left: 1.1rem;
+}
+
+.summary-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 6px;
+  height: 6px;
+  background: var(--teal);
+}
+
+.summary-portfolio a {
+  color: var(--navy);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
 .profile-signoff {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);

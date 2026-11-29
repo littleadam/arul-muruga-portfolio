@@ -89,7 +89,7 @@ export const profile = {
 };
 
 export const about =
-  "I help enterprises turn AI from strategy into measurable business outcomes — driving engineering transformation, adoption at scale, and responsible AI governance with full P&L and delivery accountability.";
+  "I run engineering programs where the results are measurable: tools shipped, hours saved, SLAs held, and compliance built in from day one.";
 
 export const navLinks = [
   { id: "impact", label: "Impact" },
@@ -116,16 +116,16 @@ export const metrics = [
     note: "Four years on Cisco Secured Linux; 7/7 every quarter for a year on 24x7 support.",
   },
   {
-    value: 664,
+    value: 600,
     suffix: "+",
     label: "FTE-hours returned",
-    note: "Saved through the AI transformation program in Year 1.",
+    note: "Saved in 3 months in Year 1 of the AI transformation program; 2,400 projected annually.",
   },
   {
     value: 93,
     suffix: "%",
     label: "Build-time reduction",
-    note: "Delivered for the wider engineering organization.",
+    note: "128.5 hours to 9 hours across 56 pipelines in the wider engineering organization.",
   },
   {
     value: 6,
@@ -145,7 +145,23 @@ export const certifications = [
   { name: "Project Management Professional (PMP)", expiry: "Dec 2027" },
   { name: "Generative AI Leader (Google Cloud)", expiry: "Sep 2028" },
   { name: "AWS Certified AI Practitioner", expiry: "Sep 2029" },
+  { name: "AWS Certified Cloud Practitioner", expiry: "" },
 ];
+
+export const profileSummary = {
+  program:
+    "In Year 1 of the AI transformation program I lead for Cisco’s Offshore Development Centre, we deployed 2 AI tools across the wider engineering organization, saved 600+ FTE-hours in 3 months, projected 2,400 hours annually and cut build time by 93%, from 128.5 hours to 9 hours across 56 pipelines. I aligned the program with the EU AI Act and ISO/IEC 42001 from the start, so governance shaped the design instead of being added afterward.",
+  owns: [
+    "AI Innovation and Adoption Program across 8 teams and 65 engineers, leading 7 Technical Leads and 15+ engineers directly",
+    "24x7 support operations with 100% SLA compliance sustained for 13+ consecutive weeks",
+    "Roadmap, risk and dependency management, resource demand planning, SoW renewals and monthly process-compliance audits",
+    "Stakeholder reporting for Cisco from HCL",
+  ],
+  technical:
+    "18 years in Linux, TCP/IP networking, C/C++, Python, Jenkins, Docker, multi-architecture builds and CI/CD. I can sit in an architecture review, challenge estimates and spot risks early.",
+  lookingFor:
+    "Senior Technical Program Manager and AI governance leadership roles in the EU.",
+};
 
 export const workingKnowledge = {
   label: "Working knowledge",
@@ -427,7 +443,7 @@ export const programmePhases = [
     title: "Measure & scale",
     copy:
       "Track FTE hours returned and build-time saved, then scale only what proves out. Two tools in Year 1, six in Year 2; Year 3 targets twelve.",
-    tags: ["664+ hours saved", "93% build reduction", "2 → 6 → 12 tools"],
+    tags: ["600+ hours in 3 months", "128.5h → 9h across 56 pipelines", "2 → 6 → 12 tools"],
   },
 ];
 

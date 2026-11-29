@@ -10,7 +10,7 @@ import {
 import Reveal from "./Reveal";
 
 const responsibilities = [
-  "Lead an AI transformation program across the Cisco ODC, using DevOps automation in Jenkins CI/CD pipelines, regression suites and AI tooling to return 664+ FTE-hours and cut build time by 93%.",
+  "Lead an AI transformation program across the Cisco ODC, using DevOps automation in Jenkins CI/CD pipelines, regression suites and AI tooling to return 600+ FTE-hours and cut build time by 93%.",
   "Manage a 65-engineer, 8-team organization through 7 Technical Leads and 15+ direct reports, with stakeholder management and client-facing escalation ownership for Cisco and its end customers.",
   "Turn delivery performance into business development: doubled client billing within a year of taking over Cisco Secured Linux, backed by 7/7 customer satisfaction.",
   "Use delivery analytics and process improvement to run monthly PCA audits, corrective action and SLA governance across on-site, remote and 24x7 support teams.",

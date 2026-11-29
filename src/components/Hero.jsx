@@ -41,7 +41,7 @@ export default function Hero() {
           </p>
 
           <p className="hero-lede">
-            18 years leading enterprise-scale engineering transformation — from deep systems
+            18 years leading enterprise-scale engineering transformation — from systems
             architecture (Linux, TCP/IP, C/C++, Python) to AI-native delivery across eight teams.
             I scale AI adoption across large engineering organizations with measurable outcomes,
             strong governance (EU AI Act, ISO/IEC 42001), and full commercial accountability.

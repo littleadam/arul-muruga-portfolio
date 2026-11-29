@@ -85,7 +85,7 @@ export default function Programme() {
                   <span>Build-time reduction</span>
                 </div>
                 <div>
-                  <strong>664+</strong>
+                  <strong>600+</strong>
                   <span>FTE-hours returned</span>
                 </div>
               </div>

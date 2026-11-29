@@ -27,12 +27,12 @@ export const cv = {
     ["linkedin.com/in/aruldswamy", "github.com/littleadam", "littleadam.github.io/arul-muruga-portfolio"],
   ],
   summary:
-    "PMP-certified Technical Project Manager and Group Technical Architect with 18 years in engineering delivery. Leads a 65-engineer, 8-team Cisco ODC with 7 Technical Leads and 15+ direct reports, owning technical program management, delivery governance, stakeholder management and DevOps automation. Drove AI transformation saving 664+ FTE-hours and 93% build time under EU AI Act / ISO 42001 governance. Uses analytics, corrective action and process improvement to strengthen delivery and grow accounts.",
+    "I run engineering programs where the results are measurable: tools shipped, hours saved, SLAs held and compliance built in from day one. In Year 1 of the AI transformation program I lead for Cisco's Offshore Development Centre, we deployed 2 AI tools across the wider engineering organization, saved 600+ FTE-hours in 3 months, projected 2,400 hours annually and cut build time by 93%, from 128.5 hours to 9 hours across 56 pipelines. I aligned the program with the EU AI Act and ISO/IEC 42001 from the start. I own roadmap, risk and dependency management, resource demand planning, SoW renewals and monthly process-compliance audits, and report to Cisco stakeholders from HCL. I bring 18 years in Linux, TCP/IP networking, C/C++, Python, Jenkins, Docker, multi-architecture builds and CI/CD, and can challenge estimates and spot risks in architecture reviews. PMP, Google Generative AI Leader, AWS Certified AI Practitioner and AWS Certified Cloud Practitioner. Seeking senior technical program management and AI governance leadership roles in the EU.",
   achievements: [
     "Lead a 65-engineer, 8-team delivery organization with 7 Technical Leads and 15+ direct reports.",
     "Doubled client billing on the Cisco Secured Linux engagement within one year of taking over the project.",
     "Sustained 7/7 customer satisfaction for four years on Cisco Secured Linux; repeated 7/7 every quarter for a year on a 24x7 support engagement.",
-    "664+ FTE-hours saved through the AI transformation program in Year 1.",
+    "600+ FTE-hours saved in 3 months in Year 1; 2,400 hours projected annually.",
     "93% build-time reduction delivered for the wider engineering organization.",
     "2 AI tools deployed in Year 1 and 6 in Year 2, against a 12-tool target for Year 3.",
     "100% SLA compliance sustained across 13+ consecutive weeks.",
@@ -46,7 +46,7 @@ export const cv = {
       intro:
         "Career progression: Member Technical Staff > Lead Engineer > Technical Lead > Senior Technical Lead > Technical Project Manager.",
       bullets: [
-        "Lead an AI transformation program across the Cisco ODC with DevOps automation in Jenkins CI/CD pipelines, regression suites and AI tooling, saving 664+ FTE-hours and 93% build time.",
+        "Lead an AI transformation program across the Cisco ODC with DevOps automation in Jenkins CI/CD pipelines, regression suites and AI tooling, saving 600+ FTE-hours and 93% build time.",
         "Manage a 65-engineer, 8-team organization through 7 Technical Leads and 15+ direct reports, owning stakeholder management and client-facing escalation support for Cisco and its end customers.",
         "Turn delivery performance into business development: doubled client billing within a year of taking over Cisco Secured Linux, backed by 7/7 customer satisfaction.",
         "Use delivery analytics and process improvement to run monthly PCA audits, corrective action and SLA governance across on-site, remote and 24x7 support teams.",
@@ -121,10 +121,11 @@ export const cv = {
     "Project Management Professional (PMP) - Project Management Institute (valid to Dec 2027)",
     "Generative AI Leader - Google Cloud (valid to Sep 2028)",
     "AWS Certified AI Practitioner - Amazon Web Services (valid to Sep 2029)",
+    "AWS Certified Cloud Practitioner - Amazon Web Services",
   ],
   additional: [
     "Independent project: algorithmic options trading system in Python, with RSI-based signals, GTT stop-loss management, trailing stops and daily loss-cap controls.",
-    "Open to technical program management, architecture and AI transformation leadership roles in engineering delivery and responsible AI governance.",
+    "Seeking senior technical program management and AI governance leadership roles in the EU.",
     "Willing to relocate to the job location.",
   ],
 };
@@ -155,12 +156,12 @@ export const cvDe = {
     ["linkedin.com/in/aruldswamy", "github.com/littleadam", "littleadam.github.io/arul-muruga-portfolio"],
   ],
   summary:
-    "PMP-zertifizierter Technischer Projektmanager und Gruppen-Technikarchitekt mit 18 Jahren Engineering-Delivery. Leitet ein 65-Ingenieur-/8-Team-Cisco-ODC mit 7 Technical Leads und 15+ Direktberichten; verantwortlich für technisches Programmmanagement, Delivery-Governance, Stakeholder-Management und DevOps-Automatisierung. Steuerte KI-Transformation mit 664+ FTE-Stunden und 93 % weniger Build-Zeit nach EU AI Act / ISO 42001. Datenanalyse, Korrekturmaßnahmen und Prozessverbesserung stärken die Delivery und bauen Kundenkonten aus.",
+    "Ich leite Engineering-Programme, deren Ergebnisse messbar sind: ausgelieferte Tools, eingesparte Stunden, gehaltene SLAs und von Anfang an eingebaute Compliance. Im ersten Jahr des KI-Transformationsprogramms, das ich für Cisco Offshore Development Centre leite, haben wir 2 KI-Tools in der breiteren Engineering-Organisation eingeführt, 600+ FTE-Stunden in 3 Monaten eingespart, 2.400 Stunden pro Jahr prognostiziert und die Build-Zeit um 93 % von 128,5 auf 9 Stunden über 56 Pipelines gesenkt. EU AI Act und ISO/IEC 42001 haben das Design von Beginn an geprägt. Ich verantworte Roadmap, Risiken, Abhängigkeiten, Ressourcenbedarfsplanung, SoW-Verlängerungen und monatliche Process-Compliance-Audits und berichte für HCL an Cisco-Stakeholder. 18 Jahre Linux, TCP/IP, C/C++, Python, Jenkins, Docker, Multi-Architektur-Builds und CI/CD; ich kann Schätzungen prüfen und Risiken früh erkennen. PMP, Google Generative AI Leader, AWS Certified AI Practitioner, AWS Certified Cloud Practitioner. Gesucht: Senior Technical Program Management und KI-Governance-Führungsrollen in der EU.",
   achievements: [
     "Leitung einer Delivery-Organisation mit 65 Ingenieuren in 8 Teams, 7 Technical Leads und 15+ Direktberichten.",
     "Verdopplung der Kundenabrechnung im Cisco-Secured-Linux-Projekt innerhalb eines Jahres nach Übernahme der Projektleitung.",
     "7/7 Kundenzufriedenheit über vier Jahre bei Cisco Secured Linux; 7/7 jedes Quartal seit einem Jahr in einem 24x7-Supportprojekt.",
-    "664+ FTE-Stunden durch das KI-Transformationsprogramm im ersten Jahr eingespart.",
+    "600+ FTE-Stunden in 3 Monaten im ersten Jahr eingespart; 2.400 Stunden pro Jahr prognostiziert.",
     "93 % kürzere Build-Zeiten für die gesamte Engineering-Organisation.",
     "2 KI-Tools im ersten Jahr und 6 im zweiten Jahr produktiv eingeführt, bei einem Ziel von 12 Tools für Jahr 3.",
     "100 % SLA-Erfüllung über 13+ aufeinanderfolgende Wochen.",
@@ -174,7 +175,7 @@ export const cvDe = {
       intro:
         "Karriereverlauf: Member Technical Staff > Lead Engineer > Technical Lead > Senior Technical Lead > Technical Project Manager.",
       bullets: [
-        "Leitung eines KI-Transformationsprogramms im Cisco ODC mit DevOps-Automatisierung in Jenkins-CI/CD, Regressionstests und KI-Tools; 664+ FTE-Stunden und 93 % weniger Build-Zeit.",
+        "Leitung eines KI-Transformationsprogramms im Cisco ODC mit DevOps-Automatisierung in Jenkins-CI/CD, Regressionstests und KI-Tools; 600+ FTE-Stunden und 93 % weniger Build-Zeit.",
         "Führung einer Organisation mit 65 Ingenieuren in 8 Teams über 7 Technical Leads und 15+ Direktberichte; Stakeholder-Management und Eskalationssteuerung für Cisco und dessen Endkunden.",
         "Umwandlung von Delivery-Leistung in Geschäftsentwicklung: Verdopplung der Kundenabrechnung innerhalb eines Jahres nach Übernahme von Cisco Secured Linux, gestützt auf 7/7 Kundenzufriedenheit.",
         "Nutzung von Datenanalyse und Prozessverbesserung für monatliche PCA-Audits, Korrekturmaßnahmen und SLA-Governance in Onsite-, Remote- und 24x7-Teams.",
@@ -251,9 +252,10 @@ export const cvDe = {
     "Project Management Professional (PMP) - Project Management Institute (gültig bis Dez 2027)",
     "Generative AI Leader - Google Cloud (gültig bis Sep 2028)",
     "AWS Certified AI Practitioner - Amazon Web Services (gültig bis Sep 2029)",
+    "AWS Certified Cloud Practitioner - Amazon Web Services",
   ],
   additional: [
-    "Unabhängiges Projekt: algorithmisches Optionshandelssystem in Python mit RSI-basierten Signalen, GTT-Stop-Loss-Verwaltung, Trailing Stops und täglichen Verlustobergrenzen. Offen für technisches Programmmanagement, Architektur und Führungsrollen in KI-Transformation, Engineering-Delivery und verantwortungsvoller KI-Governance; bereit, an den Arbeitsort umzuziehen.",
+    "Unabhängiges Projekt: algorithmisches Optionshandelssystem in Python mit RSI-basierten Signalen, GTT-Stop-Loss-Verwaltung, Trailing Stops und täglichen Verlustobergrenzen. Gesucht: Senior Technical Program Management und KI-Governance-Führungsrollen in der EU; bereit, an den Arbeitsort umzuziehen.",
   ],
 };
 
@@ -283,12 +285,12 @@ export const cvFr = {
     ["linkedin.com/in/aruldswamy", "github.com/littleadam", "littleadam.github.io/arul-muruga-portfolio"],
   ],
   summary:
-    "Chef de projet technique certifié PMP et architecte technique, 18 ans. Dirige un Cisco ODC de 65 ingénieurs, 8 équipes, 7 Technical Leads et 15+ directs ; pilote programme, gouvernance, management des parties prenantes et automatisation DevOps. Transformation IA : 664+ heures ETP économisées, 93 % de build-time en moins, sous EU AI Act / ISO 42001. Analyse de données, actions correctives et amélioration continue : delivery et développement commercial.",
+    "Je dirige des programmes d'ingénierie dont les résultats sont mesurables : outils livrés, heures économisées, SLA tenus et conformité intégrée dès le premier jour. Dans la première année du programme de transformation IA que je mène pour le Cisco Offshore Development Centre, nous avons déployé 2 outils d'IA dans l'organisation d'ingénierie, économisé 600+ heures ETP en 3 mois, projeté 2 400 heures par an et réduit le temps de build de 93 %, de 128,5 à 9 heures sur 56 pipelines. L'EU AI Act et l'ISO/IEC 42001 ont guidé la conception dès le départ. Je pilote feuille de route, risques, dépendances, planification des ressources, renouvellements de SoW et audits mensuels de conformité, et je rends des comptes aux parties prenantes de Cisco pour HCL. 18 ans en Linux, TCP/IP, C/C++, Python, Jenkins, Docker, builds multi-architectures et CI/CD ; je sais challenger les estimations et repérer les risques tôt. PMP, Google Generative AI Leader, AWS Certified AI Practitioner, AWS Certified Cloud Practitioner. Je recherche des postes de Senior Technical Program Manager et de leadership en gouvernance de l'IA dans l'UE.",
   achievements: [
     "Direction d'une organisation de delivery de 65 ingénieurs en 8 équipes, avec 7 Technical Leads et 15+ collaborateurs en direct.",
     "Doublement de la facturation client sur Cisco Secured Linux en un an après la reprise du projet.",
     "7/7 de satisfaction client pendant quatre ans sur Cisco Secured Linux ; 7/7 chaque trimestre depuis un an sur un projet de support 24x7.",
-    "664+ heures ETP économisées grâce au programme de transformation IA dès la première année.",
+    "600+ heures ETP économisées en 3 mois dès la première année ; 2 400 heures projetées par an.",
     "Réduction de 93 % des temps de build pour l'ensemble de l'organisation d'ingénierie.",
     "2 outils d'IA déployés en première année et 6 en deuxième année, pour un objectif de 12 outils en année 3.",
     "100 % de conformité SLA maintenue pendant 13+ semaines consécutives.",
@@ -302,7 +304,7 @@ export const cvFr = {
       intro:
         "Parcours : Member Technical Staff > Lead Engineer > Technical Lead > Senior Technical Lead > Technical Project Manager.",
       bullets: [
-        "Pilotage d'un programme de transformation IA au Cisco ODC avec automatisation DevOps dans Jenkins CI/CD, les tests de régression et les outils d'IA : 664+ heures ETP et 93 % de build-time économisés.",
+        "Pilotage d'un programme de transformation IA au Cisco ODC avec automatisation DevOps dans Jenkins CI/CD, les tests de régression et les outils d'IA : 600+ heures ETP et 93 % de build-time économisés.",
         "Direction d'une organisation de 65 ingénieurs en 8 équipes via 7 Technical Leads et 15+ collaborateurs directs ; management des parties prenantes et escalations pour Cisco et ses clients finaux.",
         "Conversion de la performance de livraison en développement commercial : doublement de la facturation client en un an après la reprise de Cisco Secured Linux, soutenu par un score de satisfaction de 7/7.",
         "Usage de l'analyse de données et de l'amélioration continue pour les audits PCA mensuels, les actions correctives et la gouvernance SLA des équipes sur site, distantes et 24x7.",
@@ -377,10 +379,11 @@ export const cvFr = {
     "Project Management Professional (PMP) - Project Management Institute (valide jusqu'à déc 2027)",
     "Generative AI Leader - Google Cloud (valide jusqu'à sep 2028)",
     "AWS Certified AI Practitioner - Amazon Web Services (valide jusqu'à sep 2029)",
+    "AWS Certified Cloud Practitioner - Amazon Web Services",
   ],
   additional: [
     "Projet personnel : système de trading algorithmique d'options en Python, avec signaux basés sur le RSI, gestion des stop-loss GTT, stops suiveurs et plafonds de perte quotidienne.",
-    "Ouvert aux postes de gestion de programmes techniques, d'architecture et de leadership en transformation IA, delivery d'ingénierie et gouvernance responsable de l'IA ; disposé à déménager près du lieu de travail.",
+    "Recherche des postes de Senior Technical Program Manager et de leadership en gouvernance de l'IA dans l'UE ; disposé à déménager près du lieu de travail.",
   ],
 };
 
