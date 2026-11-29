@@ -29,7 +29,7 @@ export const cv = {
   summary:
     "I run engineering programs where the results are measurable: tools shipped, hours saved, SLAs held and compliance built in from day one. In Year 1 of the AI transformation program I lead for Cisco's Offshore Development Centre, we deployed 2 AI tools across the wider engineering organization, saved 600+ FTE-hours in 3 months, projected 2,400 hours annually and cut build time by 93%, from 128.5 hours to 9 hours across 56 pipelines. I aligned the program with the EU AI Act and ISO/IEC 42001 from the start. I own roadmap, risk and dependency management, resource demand planning, SoW renewals and monthly process-compliance audits, and report to Cisco stakeholders from HCL. I bring 18 years in Linux, TCP/IP networking, C/C++, Python, Jenkins, Docker, multi-architecture builds and CI/CD, and can challenge estimates and spot risks in architecture reviews. PMP, Google Generative AI Leader, AWS Certified AI Practitioner and AWS Certified Cloud Practitioner. Seeking senior technical program management and AI governance leadership roles in the EU.",
   achievements: [
-    "Lead a 65-engineer, 8-team delivery organization with 7 Technical Leads and 15+ direct reports.",
+    "Lead four concurrent delivery workstreams: Cisco Secured Linux (8 engineers, 4 tech leads), 24x7 support (6 engineers, 4 tech leads), AI transformation (65+ engineers, 8 teams) and engineer resource demand (51 technical leads).",
     "Doubled client billing on the Cisco Secured Linux engagement within one year of taking over the project.",
     "Sustained 7/7 customer satisfaction for four years on Cisco Secured Linux; repeated 7/7 every quarter for a year on a 24x7 support engagement.",
     "600+ FTE-hours saved in 3 months in Year 1; 2,400 hours projected annually.",
@@ -47,10 +47,10 @@ export const cv = {
         "Career progression: Member Technical Staff > Lead Engineer > Technical Lead > Senior Technical Lead > Technical Project Manager.",
       bullets: [
         "Lead an AI transformation program across the Cisco ODC with DevOps automation in Jenkins CI/CD pipelines, regression suites and AI tooling, saving 600+ FTE-hours and 93% build time.",
-        "Manage a 65-engineer, 8-team organization through 7 Technical Leads and 15+ direct reports, owning stakeholder management and client-facing escalation support for Cisco and its end customers.",
-        "Turn delivery performance into business development: doubled client billing within a year of taking over Cisco Secured Linux, backed by 7/7 customer satisfaction.",
-        "Use delivery analytics and process improvement to run monthly PCA audits, corrective action and SLA governance across on-site, remote and 24x7 support teams.",
-        "Head resource demand management and AI governance under the EU AI Act and ISO/IEC 42001, from open positions and hiring panels to responsible adoption.",
+        "Lead four concurrent delivery workstreams across Cisco Secured Linux, 24x7 support, AI transformation and engineer resource demand, with stakeholder management and client-facing escalation ownership for Cisco and its end customers.",
+        "Turn delivery performance into business development: doubled client billing within a year of taking over Cisco Secured Linux and sustained 7/7 customer satisfaction on both Cisco Secured Linux and 24x7 support.",
+        "Use delivery analytics and process improvement to run monthly PCI audits with the quality team, corrective action and SLA governance across on-site, remote and 24x7 support teams.",
+        "Head engineer resource demand across 51 technical leads, coordinating technical interviews and panels with HR, alongside AI governance under the EU AI Act and ISO/IEC 42001.",
       ],
     },
     {
@@ -158,7 +158,7 @@ export const cvDe = {
   summary:
     "Ich leite Engineering-Programme, deren Ergebnisse messbar sind: ausgelieferte Tools, eingesparte Stunden, gehaltene SLAs und von Anfang an eingebaute Compliance. Im ersten Jahr des KI-Transformationsprogramms, das ich für Cisco Offshore Development Centre leite, haben wir 2 KI-Tools in der breiteren Engineering-Organisation eingeführt, 600+ FTE-Stunden in 3 Monaten eingespart, 2.400 Stunden pro Jahr prognostiziert und die Build-Zeit um 93 % von 128,5 auf 9 Stunden über 56 Pipelines gesenkt. EU AI Act und ISO/IEC 42001 haben das Design von Beginn an geprägt. Ich verantworte Roadmap, Risiken, Abhängigkeiten, Ressourcenbedarfsplanung, SoW-Verlängerungen und monatliche Process-Compliance-Audits und berichte für HCL an Cisco-Stakeholder. 18 Jahre Linux, TCP/IP, C/C++, Python, Jenkins, Docker, Multi-Architektur-Builds und CI/CD; ich kann Schätzungen prüfen und Risiken früh erkennen. PMP, Google Generative AI Leader, AWS Certified AI Practitioner, AWS Certified Cloud Practitioner. Gesucht: Senior Technical Program Management und KI-Governance-Führungsrollen in der EU.",
   achievements: [
-    "Leitung einer Delivery-Organisation mit 65 Ingenieuren in 8 Teams, 7 Technical Leads und 15+ Direktberichten.",
+    "Leitung von vier parallelen Delivery-Workstreams: Cisco Secured Linux (8 Ingenieure, 4 Tech Leads), 24x7-Support (6 Ingenieure, 4 Tech Leads), KI-Transformation (65+ Ingenieure, 8 Teams) und Ressourcenbedarf (51 Technical Leads).",
     "Verdopplung der Kundenabrechnung im Cisco-Secured-Linux-Projekt innerhalb eines Jahres nach Übernahme der Projektleitung.",
     "7/7 Kundenzufriedenheit über vier Jahre bei Cisco Secured Linux; 7/7 jedes Quartal seit einem Jahr in einem 24x7-Supportprojekt.",
     "600+ FTE-Stunden in 3 Monaten im ersten Jahr eingespart; 2.400 Stunden pro Jahr prognostiziert.",
@@ -176,10 +176,10 @@ export const cvDe = {
         "Karriereverlauf: Member Technical Staff > Lead Engineer > Technical Lead > Senior Technical Lead > Technical Project Manager.",
       bullets: [
         "Leitung eines KI-Transformationsprogramms im Cisco ODC mit DevOps-Automatisierung in Jenkins-CI/CD, Regressionstests und KI-Tools; 600+ FTE-Stunden und 93 % weniger Build-Zeit.",
-        "Führung einer Organisation mit 65 Ingenieuren in 8 Teams über 7 Technical Leads und 15+ Direktberichte; Stakeholder-Management und Eskalationssteuerung für Cisco und dessen Endkunden.",
-        "Umwandlung von Delivery-Leistung in Geschäftsentwicklung: Verdopplung der Kundenabrechnung innerhalb eines Jahres nach Übernahme von Cisco Secured Linux, gestützt auf 7/7 Kundenzufriedenheit.",
-        "Nutzung von Datenanalyse und Prozessverbesserung für monatliche PCA-Audits, Korrekturmaßnahmen und SLA-Governance in Onsite-, Remote- und 24x7-Teams.",
-        "Leitung des Ressourcenbedarfsmanagements und der KI-Governance nach EU AI Act und ISO/IEC 42001 - von offenen Stellen über Interview-Panels bis zur verantwortungsvollen Adoption.",
+        "Leitung von vier parallelen Delivery-Workstreams in Cisco Secured Linux, 24x7-Support, KI-Transformation und Ressourcenbedarf; Stakeholder-Management und Eskalationssteuerung für Cisco und dessen Endkunden.",
+        "Umwandlung von Delivery-Leistung in Geschäftsentwicklung: Verdopplung der Kundenabrechnung innerhalb eines Jahres nach Übernahme von Cisco Secured Linux und 7/7 Kundenzufriedenheit in Cisco Secured Linux und 24x7-Support.",
+        "Nutzung von Datenanalyse und Prozessverbesserung für monatliche PCI-Audits mit dem Qualitätsteam, Korrekturmaßnahmen und SLA-Governance in Onsite-, Remote- und 24x7-Teams.",
+        "Leitung des Ressourcenbedarfs über 51 Technical Leads, Koordination der technischen Interviews und Panels mit HR sowie KI-Governance nach EU AI Act und ISO/IEC 42001.",
       ],
     },
     {
@@ -287,7 +287,7 @@ export const cvFr = {
   summary:
     "Je dirige des programmes d'ingénierie dont les résultats sont mesurables : outils livrés, heures économisées, SLA tenus et conformité intégrée dès le premier jour. Dans la première année du programme de transformation IA que je mène pour le Cisco Offshore Development Centre, nous avons déployé 2 outils d'IA dans l'organisation d'ingénierie, économisé 600+ heures ETP en 3 mois, projeté 2 400 heures par an et réduit le temps de build de 93 %, de 128,5 à 9 heures sur 56 pipelines. L'EU AI Act et l'ISO/IEC 42001 ont guidé la conception dès le départ. Je pilote feuille de route, risques, dépendances, planification des ressources, renouvellements de SoW et audits mensuels de conformité, et je rends des comptes aux parties prenantes de Cisco pour HCL. 18 ans en Linux, TCP/IP, C/C++, Python, Jenkins, Docker, builds multi-architectures et CI/CD ; je sais challenger les estimations et repérer les risques tôt. PMP, Google Generative AI Leader, AWS Certified AI Practitioner, AWS Certified Cloud Practitioner. Je recherche des postes de Senior Technical Program Manager et de leadership en gouvernance de l'IA dans l'UE.",
   achievements: [
-    "Direction d'une organisation de delivery de 65 ingénieurs en 8 équipes, avec 7 Technical Leads et 15+ collaborateurs en direct.",
+    "Direction de quatre workstreams parallèles : Cisco Secured Linux (8 ingénieurs, 4 tech leads), support 24x7 (6 ingénieurs, 4 tech leads), transformation IA (65+ ingénieurs, 8 équipes) et demande de ressources (51 technical leads).",
     "Doublement de la facturation client sur Cisco Secured Linux en un an après la reprise du projet.",
     "7/7 de satisfaction client pendant quatre ans sur Cisco Secured Linux ; 7/7 chaque trimestre depuis un an sur un projet de support 24x7.",
     "600+ heures ETP économisées en 3 mois dès la première année ; 2 400 heures projetées par an.",
@@ -305,10 +305,10 @@ export const cvFr = {
         "Parcours : Member Technical Staff > Lead Engineer > Technical Lead > Senior Technical Lead > Technical Project Manager.",
       bullets: [
         "Pilotage d'un programme de transformation IA au Cisco ODC avec automatisation DevOps dans Jenkins CI/CD, les tests de régression et les outils d'IA : 600+ heures ETP et 93 % de build-time économisés.",
-        "Direction d'une organisation de 65 ingénieurs en 8 équipes via 7 Technical Leads et 15+ collaborateurs directs ; management des parties prenantes et escalations pour Cisco et ses clients finaux.",
-        "Conversion de la performance de livraison en développement commercial : doublement de la facturation client en un an après la reprise de Cisco Secured Linux, soutenu par un score de satisfaction de 7/7.",
-        "Usage de l'analyse de données et de l'amélioration continue pour les audits PCA mensuels, les actions correctives et la gouvernance SLA des équipes sur site, distantes et 24x7.",
-        "Gestion de la demande de ressources et gouvernance IA sous EU AI Act / ISO 42001, des postes ouverts aux jurys d'entretien jusqu'à une adoption responsable.",
+        "Direction de quatre workstreams parallèles sur Cisco Secured Linux, le support 24x7, la transformation IA et la demande de ressources ; management des parties prenantes et escalations pour Cisco et ses clients finaux.",
+        "Conversion de la performance de livraison en développement commercial : doublement de la facturation client en un an après la reprise de Cisco Secured Linux et score de satisfaction de 7/7 sur Cisco Secured Linux et le support 24x7.",
+        "Usage de l'analyse de données et de l'amélioration continue pour les audits PCI mensuels avec l'équipe qualité, les actions correctives et la gouvernance SLA des équipes sur site, distantes et 24x7.",
+        "Gestion de la demande de ressources avec 51 technical leads, coordination des entretiens techniques et des jurys avec les RH, ainsi que gouvernance IA sous EU AI Act / ISO 42001.",
       ],
     },
     {

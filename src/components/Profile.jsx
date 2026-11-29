@@ -2,12 +2,13 @@ import { about, availability, certifications, profile, profileSummary } from "..
 import Reveal from "./Reveal";
 
 const mandate = [
-  ["Programs", "3 concurrent engineering programs"],
-  ["Organization", "65 engineers · 8 teams"],
-  ["Direct leadership", "7 Technical Leads · 15+ engineers"],
+  ["Current work", "4 concurrent delivery workstreams"],
+  ["AI program", "65+ engineers · 8 teams"],
+  ["Secured Linux", "8 engineers · 4 tech leads · 7/7 CSAT"],
+  ["24x7 support", "6 engineers · 4 tech leads · 7/7 CSAT"],
+  ["Resource demand", "51 technical leads · technical interviews"],
   ["Client interface", "Cisco ODC · end-customer escalations"],
-  ["Focus", "AI-native delivery · technical architecture"],
-  ["Governance", "EU AI Act · ISO/IEC 42001"],
+  ["Governance", "EU AI Act · ISO/IEC 42001 · monthly PCI audits"],
   ["Based", `${availability.base} · open to relocation`],
   ["Languages", "English · Tamil · German (A1, certification in progress)"],
 ];
@@ -19,7 +20,7 @@ export default function Profile() {
         <Reveal className="profile-copy">
           <p className="eyebrow">02 — Profile</p>
           <h2 className="section-title">
-            Engineering depth,
+            Engineering grounding,
             <br />
             translated into <em>delivery.</em>
           </h2>
@@ -81,8 +82,8 @@ export default function Profile() {
               <span className="mandate-index">2026</span>
             </div>
             <h3 className="mandate-title">
-              Three concurrent engineering programs across a 65-engineer
-              organization.
+              Four concurrent delivery workstreams, from an AI adoption program
+              across 65+ engineers to customer-facing support.
             </h3>
 
             <dl className="mandate-list">

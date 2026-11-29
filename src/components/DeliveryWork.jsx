@@ -16,8 +16,8 @@ export default function DeliveryWork() {
             </h2>
           </div>
           <p className="section-lede">
-            Eight Cisco platform and support programs, two embedded-product roles
-            and a career spent moving from hands-on engineering into team
+            Ten Cisco programs and support engagements, two embedded-product
+            roles and a career spent moving from hands-on engineering into team
             leadership. Open a project for the role, the customers and the
             technical scope.
           </p>

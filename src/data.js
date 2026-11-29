@@ -152,9 +152,9 @@ export const profileSummary = {
   program:
     "In Year 1 of the AI transformation program I lead for Cisco’s Offshore Development Centre, we deployed 2 AI tools across the wider engineering organization, saved 600+ FTE-hours in 3 months, projected 2,400 hours annually and cut build time by 93%, from 128.5 hours to 9 hours across 56 pipelines. I aligned the program with the EU AI Act and ISO/IEC 42001 from the start, so governance shaped the design instead of being added afterward.",
   owns: [
-    "AI Innovation and Adoption Program across 8 teams and 65 engineers, leading 7 Technical Leads and 15+ engineers directly",
-    "24x7 support operations with 100% SLA compliance sustained for 13+ consecutive weeks",
-    "Roadmap, risk and dependency management, resource demand planning, SoW renewals and monthly process-compliance audits",
+    "Four concurrent workstreams: Cisco Secured Linux (8 engineers, 4 tech leads), 24x7 support (6 engineers, 4 tech leads), AI transformation (65+ engineers, 8 teams), and engineer resource demand (51 technical leads)",
+    "Doubled client billing on Cisco Secured Linux and sustained 7/7 customer satisfaction on both Cisco Secured Linux and 24x7 support",
+    "Roadmap, risk and dependency management, technical interviews, resource demand planning, SoW renewals and monthly PCI audits",
     "Stakeholder reporting for Cisco from HCL",
   ],
   technical:
@@ -177,7 +177,7 @@ export const workingKnowledge = {
 export const resourceDemand = {
   title: "Engineer resource demand",
   intro:
-    "I head the resource-filling process for my delivery unit — from open position to interview outcome.",
+    "I head the resource-filling process for my delivery unit, working with 51 technical leads and coordinating technical interviews from open position to outcome.",
   steps: [
     {
       label: "Demand",
@@ -189,7 +189,7 @@ export const resourceDemand = {
     },
     {
       label: "Panels",
-      copy: "Select interview panelists for each candidate.",
+      copy: "Select interview panelists from the 51 technical leads and coordinate the technical interview panels.",
     },
     {
       label: "Reviews",
@@ -237,12 +237,12 @@ export const deliveryProjects = [
   {
     company: "HCL Technologies · Cisco ODC",
     era: "2010 – present",
-    note: "Current focus: AI transformation, Cisco Secured Linux and 24x7 support; earlier platform engineering and field support for Cisco and its end customers.",
+    note: "Current focus: Cisco Secured Linux, 24x7 support, AI transformation and engineer resource demand; earlier platform engineering and field support for Cisco and its end customers.",
     projects: [
       {
         name: "Cisco Secured Linux",
         role: "Team Lead",
-        team: "12 engineers",
+        team: "8 engineers · 4 tech leads",
         customers: "Cisco Systems",
         tech: ["Linux", "Runtime Defense (RTD)", "OSC", "SafeC", "Containerization", "Jenkins"],
         summary:
@@ -257,7 +257,7 @@ export const deliveryProjects = [
       {
         name: "24x7 infrastructure and application support",
         role: "Technical Project Manager",
-        team: "6 engineers · 3 rotating shifts",
+        team: "6 engineers · 4 tech leads · 3 rotating shifts",
         customers: "Cisco Systems",
         tech: [
           "24x7 operations",
@@ -269,15 +269,57 @@ export const deliveryProjects = [
           "AI-assisted support",
         ],
         summary:
-          "One of three active engagements, alongside Cisco Secured Linux and the AI transformation program: round-the-clock infrastructure and application support for Cisco Systems, with SLA-backed incident response and operational governance.",
+          "One of four concurrent engagements: round-the-clock infrastructure and application support for Cisco Systems, with SLA-backed incident response and operational governance.",
         contributions: [
-          "Managed end-to-end 24x7 support across three rotating shifts of six engineers, maintaining uninterrupted coverage, incident resolution and SLA compliance.",
+          "Managed end-to-end 24x7 support across three rotating shifts of six engineers and four tech leads, maintaining uninterrupted coverage, incident resolution and SLA compliance.",
           "Established operational governance for shift handovers, incident ownership, escalation management, daily health checks and service performance reviews.",
           "Partnered with Cisco stakeholders on service reviews, critical escalations, operational risks and alignment of support priorities with business needs.",
           "Built standardized SOPs, troubleshooting guides and incident documentation, with structured knowledge transfer and cross-training that reduced single-person dependency.",
           "Drove proactive problem management through recurring incident analysis, root-cause reviews and preventive actions that improved service stability.",
           "Identified automation for health checks, log analysis, incident reporting and operational monitoring, and championed AI-assisted troubleshooting and knowledge retrieval.",
           "Tracked operational KPIs, SLA trends and incident patterns, driving corrective and preventive actions that sustained 7/7 customer satisfaction every quarter for a year.",
+        ],
+      },
+      {
+        name: "AI transformation program",
+        role: "Technical Project Manager",
+        team: "65+ engineers · 8 teams",
+        customers: "Cisco ODC",
+        tech: [
+          "AI tooling",
+          "Jenkins",
+          "CI/CD",
+          "EU AI Act",
+          "ISO/IEC 42001",
+        ],
+        summary:
+          "An engineering-wide adoption program that moved AI tooling into delivery, measured the return in hours and build time, and built governance into the design from day one.",
+        contributions: [
+          "Deployed 2 AI tools in Year 1 and 6 in Year 2, against a 12-tool target for Year 3, across the wider engineering organization.",
+          "Saved 600+ FTE-hours in 3 months in Year 1, with 2,400 hours projected annually.",
+          "Cut build time by 93%, from 128.5 hours to 9 hours across 56 pipelines.",
+          "Aligned the program with the EU AI Act and ISO/IEC 42001 from the start so governance shaped the design rather than being added afterward.",
+          "Ran monthly PCI audits with the quality team and reported outcomes to Cisco stakeholders from HCL.",
+        ],
+      },
+      {
+        name: "Engineer resource demand",
+        role: "Technical Project Manager",
+        team: "51 technical leads",
+        customers: "HCL · Cisco ODC",
+        tech: [
+          "Resource planning",
+          "Interview panels",
+          "HR coordination",
+          "SoW renewals",
+        ],
+        summary:
+          "A delivery-enablement workstream that fills engineering demand by coordinating technical leads, interview panels and HR updates across the unit.",
+        contributions: [
+          "Collect open engineer positions from the delivery teams and work with HR to bring forward suitable candidates.",
+          "Coordinate technical interviews using a pool of 51 technical leads and select panelists for each candidate.",
+          "Gather panel reviews and interview outcomes, then keep HR teams updated through the process.",
+          "Support SoW renewals and monthly PCI audits with the quality team.",
         ],
       },
       {
@@ -466,7 +508,7 @@ export const arc = [
   {
     number: "04",
     title: "Program leadership",
-    copy: "65 engineers, 8 teams, and a leadership bench of 7 Technical Leads and 15+ engineers.",
+    copy: "65+ engineers across 8 teams, with technical leads in each team and 600+ FTE-hours returned in Year 1.",
   },
   {
     number: "05",

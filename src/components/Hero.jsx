@@ -6,10 +6,13 @@ const atAGlance = [
   ["Tenure", "18 years in engineering"],
   ["Credential", "PMP® certified · PMI, valid to Dec 2027"],
   ["At HCL", "Since 2010"],
-  ["Scope", "65 engineers · 8 teams"],
-  ["Leadership", "7 Technical Leads · 15+ engineers"],
+  ["Current work", "4 concurrent delivery workstreams"],
+  ["AI program", "65+ engineers · 8 teams"],
+  ["Secured Linux", "8 engineers · 4 tech leads"],
+  ["24x7 support", "6 engineers · 4 tech leads"],
+  ["Resource demand", "51 technical leads · interviews"],
   ["Client interface", "Cisco ODC · end-customer escalations"],
-  ["Governance", "EU AI Act · ISO/IEC 42001"],
+  ["Governance", "EU AI Act · ISO/IEC 42001 · PCI audits"],
   ["Relocation", "Willing to move to the job location"],
 ];
 

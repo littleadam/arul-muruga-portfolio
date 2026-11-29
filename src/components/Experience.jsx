@@ -11,10 +11,10 @@ import Reveal from "./Reveal";
 
 const responsibilities = [
   "Lead an AI transformation program across the Cisco ODC, using DevOps automation in Jenkins CI/CD pipelines, regression suites and AI tooling to return 600+ FTE-hours and cut build time by 93%.",
-  "Manage a 65-engineer, 8-team organization through 7 Technical Leads and 15+ direct reports, with stakeholder management and client-facing escalation ownership for Cisco and its end customers.",
+  "Lead four concurrent delivery workstreams: Cisco Secured Linux (8 engineers, 4 tech leads), 24x7 support (6 engineers, 4 tech leads), AI transformation (65+ engineers, 8 teams) and engineer resource demand (51 technical leads).",
   "Turn delivery performance into business development: doubled client billing within a year of taking over Cisco Secured Linux, backed by 7/7 customer satisfaction.",
-  "Use delivery analytics and process improvement to run monthly PCA audits, corrective action and SLA governance across on-site, remote and 24x7 support teams.",
-  "Head resource demand management and AI governance under the EU AI Act and ISO/IEC 42001, from open positions and hiring panels to responsible adoption.",
+  "Use delivery analytics and process improvement to run monthly PCI audits with the quality team, corrective action and SLA governance across on-site, remote and 24x7 support teams.",
+  "Head engineer resource demand across 51 technical leads, coordinating technical interviews and panels with HR, alongside AI governance under the EU AI Act and ISO/IEC 42001.",
 ];
 
 export default function Experience() {
@@ -76,12 +76,12 @@ export default function Experience() {
               </ul>
 
               <div className="role-scope" aria-label="Role scope">
-                <span>65 engineers</span>
+                <span>65+ engineers</span>
                 <span>8 teams</span>
-                <span>7 technical leads</span>
-                <span>15+ direct reports</span>
+                <span>4 workstreams</span>
+                <span>51 technical leads</span>
                 <span>Client &amp; end-customer interface</span>
-                <span>Resource demand</span>
+                <span>PCI audits</span>
               </div>
             </article>
           </Reveal>
