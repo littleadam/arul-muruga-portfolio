@@ -76,7 +76,7 @@ export const availability = {
 
 export const profile = {
   name: "Arul Muruga",
-  role: "Technical Project Manager | Group Technical Architect | AI Transformation and Governance Leader",
+  role: "Senior Engineering & Delivery Leader | Technical Program Manager | Group Technical Architect",
   location: "Chennai, India",
   website: "https://littleadam.github.io/arul-muruga-portfolio/",
   websiteDisplay: "littleadam.github.io/arul-muruga-portfolio",
@@ -89,7 +89,7 @@ export const profile = {
 };
 
 export const about =
-  "I run engineering programs where the results are measurable: tools shipped, hours saved, SLAs held, and compliance built in from day one.";
+  "I am a senior management professional running engineering delivery where the results are measurable: tools shipped, hours saved, SLAs held and compliance built in from day one. AI transformation is experience I have delivered successfully, not the title I lead with.";
 
 export const navLinks = [
   { id: "impact", label: "Impact" },
@@ -160,7 +160,7 @@ export const profileSummary = {
   technical:
     "18 years in Linux, TCP/IP networking, C/C++, Python, Jenkins, Docker, multi-architecture builds and CI/CD. I can sit in an architecture review, challenge estimates and spot risks early.",
   lookingFor:
-    "Senior Technical Program Manager and AI governance leadership roles in the EU.",
+    "Senior management and technical program leadership roles in engineering delivery in the EU, where AI transformation is part of the mandate rather than the whole job.",
 };
 
 export const workingKnowledge = {
@@ -537,7 +537,7 @@ export const expertise = [
     tags: [
       "Technical program management",
       "Technical architecture",
-      "AI transformation program leadership",
+      "AI transformation delivery",
       "Delivery governance",
       "Team leadership",
     ],

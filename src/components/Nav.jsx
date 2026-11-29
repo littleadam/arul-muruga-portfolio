@@ -69,7 +69,7 @@ export default function Nav() {
           </span>
           <span className="brand-text">
             <strong>{profile.name}</strong>
-            <span>AI Transformation &amp; Governance Leader</span>
+            <span>Senior Engineering &amp; Delivery Leader</span>
           </span>
         </a>
 

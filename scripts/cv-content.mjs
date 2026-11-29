@@ -21,13 +21,13 @@ export const cv = {
     of: "of",
   },
   name: "ARUL MURUGA",
-  role: "PMP-certified Technical Project Manager | Group Technical Architect | AI Transformation & Governance Leader",
+  role: "PMP-certified Senior Engineering & Delivery Leader | Technical Program Manager | Group Technical Architect",
   contact: [
     ["Chennai, Tamil Nadu, India", "arulmuruga.ad@gmail.com", "+91 78450 23186"],
     ["linkedin.com/in/aruldswamy", "github.com/littleadam", "littleadam.github.io/arul-muruga-portfolio"],
   ],
   summary:
-    "I run engineering programs where the results are measurable: tools shipped, hours saved, SLAs held and compliance built in from day one. In Year 1 of the AI transformation program I lead for Cisco's Offshore Development Centre, we deployed 2 AI tools across the wider engineering organization, saved 600+ FTE-hours in 3 months, projected 2,400 hours annually and cut build time by 93%, from 128.5 hours to 9 hours across 56 pipelines. I aligned the program with the EU AI Act and ISO/IEC 42001 from the start. I own roadmap, risk and dependency management, resource demand planning, SoW renewals and monthly process-compliance audits, and report to Cisco stakeholders from HCL. I bring 18 years in Linux, TCP/IP networking, C/C++, Python, Jenkins, Docker, multi-architecture builds and CI/CD, and can challenge estimates and spot risks in architecture reviews. PMP, Google Generative AI Leader, AWS Certified AI Practitioner and AWS Certified Cloud Practitioner. Seeking senior technical program management and AI governance leadership roles in the EU.",
+    "As a senior management professional I run engineering delivery where the results are measurable: tools shipped, hours saved, SLAs held and compliance built in from day one. AI transformation is successful experience I have delivered, not the title I lead with. In Year 1 of the AI transformation program I led for Cisco's Offshore Development Centre, we deployed 2 AI tools across the wider engineering organization, saved 600+ FTE-hours in 3 months, projected 2,400 hours annually and cut build time by 93%, from 128.5 hours to 9 hours across 56 pipelines. I aligned the program with the EU AI Act and ISO/IEC 42001 from the start. I own roadmap, risk and dependency management, resource demand planning, SoW renewals and monthly process-compliance audits, and report to Cisco stakeholders from HCL. I bring 18 years in Linux, TCP/IP networking, C/C++, Python, Jenkins, Docker, multi-architecture builds and CI/CD, and can challenge estimates and spot risks in architecture reviews. PMP, Google Generative AI Leader, AWS Certified AI Practitioner and AWS Certified Cloud Practitioner. Seeking senior management and technical program leadership roles in engineering delivery in the EU.",
   achievements: [
     "Lead four concurrent delivery workstreams: Cisco Secured Linux (8 engineers, 4 tech leads), 24x7 support (6 engineers, 4 tech leads), AI transformation (65+ engineers, 8 teams) and engineer resource demand (51 technical leads).",
     "Doubled client billing on the Cisco Secured Linux engagement within one year of taking over the project.",
@@ -125,7 +125,7 @@ export const cv = {
   ],
   additional: [
     "Independent project: algorithmic options trading system in Python, with RSI-based signals, GTT stop-loss management, trailing stops and daily loss-cap controls.",
-    "Seeking senior technical program management and AI governance leadership roles in the EU.",
+    "Seeking senior management and technical program leadership roles in engineering delivery in the EU, where AI transformation is part of the mandate rather than the whole job.",
     "Willing to relocate to the job location.",
   ],
 };
@@ -150,13 +150,13 @@ export const cvDe = {
     of: "von",
   },
   name: "ARUL MURUGA",
-  role: "PMP-zertifizierter Technischer Projektmanager | Gruppen-Technikarchitekt | Leiter KI-Transformation & KI-Governance",
+  role: "Senior Engineering & Delivery Leader | Technischer Projektmanager | Gruppen-Technikarchitekt",
   contact: [
     ["Chennai, Tamil Nadu, Indien", "arulmuruga.ad@gmail.com", "+91 78450 23186"],
     ["linkedin.com/in/aruldswamy", "github.com/littleadam", "littleadam.github.io/arul-muruga-portfolio"],
   ],
   summary:
-    "Ich leite Engineering-Programme, deren Ergebnisse messbar sind: ausgelieferte Tools, eingesparte Stunden, gehaltene SLAs und von Anfang an eingebaute Compliance. Im ersten Jahr des KI-Transformationsprogramms, das ich für Cisco Offshore Development Centre leite, haben wir 2 KI-Tools in der breiteren Engineering-Organisation eingeführt, 600+ FTE-Stunden in 3 Monaten eingespart, 2.400 Stunden pro Jahr prognostiziert und die Build-Zeit um 93 % von 128,5 auf 9 Stunden über 56 Pipelines gesenkt. EU AI Act und ISO/IEC 42001 haben das Design von Beginn an geprägt. Ich verantworte Roadmap, Risiken, Abhängigkeiten, Ressourcenbedarfsplanung, SoW-Verlängerungen und monatliche Process-Compliance-Audits und berichte für HCL an Cisco-Stakeholder. 18 Jahre Linux, TCP/IP, C/C++, Python, Jenkins, Docker, Multi-Architektur-Builds und CI/CD; ich kann Schätzungen prüfen und Risiken früh erkennen. PMP, Google Generative AI Leader, AWS Certified AI Practitioner, AWS Certified Cloud Practitioner. Gesucht: Senior Technical Program Management und KI-Governance-Führungsrollen in der EU.",
+    "Als Senior-Management-Professional leite ich Engineering-Delivery, deren Ergebnisse messbar sind: ausgelieferte Tools, eingesparte Stunden, gehaltene SLAs und von Anfang an eingebaute Compliance. KI-Transformation ist erfolgreich gelieferte Erfahrung, nicht der Titel, mit dem ich mich vorstelle. Im ersten Jahr des KI-Transformationsprogramms, das ich für Cisco Offshore Development Centre geleitet habe, haben wir 2 KI-Tools in der breiteren Engineering-Organisation eingeführt, 600+ FTE-Stunden in 3 Monaten eingespart, 2.400 Stunden pro Jahr prognostiziert und die Build-Zeit um 93 % von 128,5 auf 9 Stunden über 56 Pipelines gesenkt. EU AI Act und ISO/IEC 42001 haben das Design von Beginn an geprägt. Ich verantworte Roadmap, Risiken, Abhängigkeiten, Ressourcenbedarfsplanung, SoW-Verlängerungen und monatliche Process-Compliance-Audits und berichte für HCL an Cisco-Stakeholder. 18 Jahre Linux, TCP/IP, C/C++, Python, Jenkins, Docker, Multi-Architektur-Builds und CI/CD; ich kann Schätzungen prüfen und Risiken früh erkennen. PMP, Google Generative AI Leader, AWS Certified AI Practitioner, AWS Certified Cloud Practitioner. Gesucht: Senior-Management- und Technical-Program-Leadership-Rollen in der Engineering-Delivery in der EU.",
   achievements: [
     "Leitung von vier parallelen Delivery-Workstreams: Cisco Secured Linux (8 Ingenieure, 4 Tech Leads), 24x7-Support (6 Ingenieure, 4 Tech Leads), KI-Transformation (65+ Ingenieure, 8 Teams) und Ressourcenbedarf (51 Technical Leads).",
     "Verdopplung der Kundenabrechnung im Cisco-Secured-Linux-Projekt innerhalb eines Jahres nach Übernahme der Projektleitung.",
@@ -255,7 +255,7 @@ export const cvDe = {
     "AWS Certified Cloud Practitioner - Amazon Web Services",
   ],
   additional: [
-    "Unabhängiges Projekt: algorithmisches Optionshandelssystem in Python mit RSI-basierten Signalen, GTT-Stop-Loss-Verwaltung, Trailing Stops und täglichen Verlustobergrenzen. Gesucht: Senior Technical Program Management und KI-Governance-Führungsrollen in der EU; bereit, an den Arbeitsort umzuziehen.",
+    "Unabhängiges Projekt: algorithmisches Optionshandelssystem in Python mit RSI-basierten Signalen, GTT-Stop-Loss-Verwaltung, Trailing Stops und täglichen Verlustobergrenzen. Gesucht: Senior-Management- und Technical-Program-Leadership-Rollen in der Engineering-Delivery in der EU, in denen KI-Transformation Teil des Mandats ist; bereit, an den Arbeitsort umzuziehen.",
   ],
 };
 
@@ -279,13 +279,13 @@ export const cvFr = {
     of: "sur",
   },
   name: "ARUL MURUGA",
-  role: "Chef de projet technique certifié PMP | Architecte technique de groupe | Responsable transformation et gouvernance IA",
+  role: "Senior Engineering & Delivery Leader | Chef de projet technique certifié PMP | Architecte technique de groupe",
   contact: [
     ["Chennai, Tamil Nadu, Inde", "arulmuruga.ad@gmail.com", "+91 78450 23186"],
     ["linkedin.com/in/aruldswamy", "github.com/littleadam", "littleadam.github.io/arul-muruga-portfolio"],
   ],
   summary:
-    "Je dirige des programmes d'ingénierie dont les résultats sont mesurables : outils livrés, heures économisées, SLA tenus et conformité intégrée dès le premier jour. Dans la première année du programme de transformation IA que je mène pour le Cisco Offshore Development Centre, nous avons déployé 2 outils d'IA dans l'organisation d'ingénierie, économisé 600+ heures ETP en 3 mois, projeté 2 400 heures par an et réduit le temps de build de 93 %, de 128,5 à 9 heures sur 56 pipelines. L'EU AI Act et l'ISO/IEC 42001 ont guidé la conception dès le départ. Je pilote feuille de route, risques, dépendances, planification des ressources, renouvellements de SoW et audits mensuels de conformité, et je rends des comptes aux parties prenantes de Cisco pour HCL. 18 ans en Linux, TCP/IP, C/C++, Python, Jenkins, Docker, builds multi-architectures et CI/CD ; je sais challenger les estimations et repérer les risques tôt. PMP, Google Generative AI Leader, AWS Certified AI Practitioner, AWS Certified Cloud Practitioner. Je recherche des postes de Senior Technical Program Manager et de leadership en gouvernance de l'IA dans l'UE.",
+    "En tant que manager senior, je dirige la delivery d'ingénierie dont les résultats sont mesurables : outils livrés, heures économisées, SLA tenus et conformité intégrée dès le premier jour. La transformation IA est une expérience réussie que j'ai livrée, et non le titre que je mets en avant. Dans la première année du programme de transformation IA que j'ai mené pour le Cisco Offshore Development Centre, nous avons déployé 2 outils d'IA dans l'organisation d'ingénierie, économisé 600+ heures ETP en 3 mois, projeté 2 400 heures par an et réduit le temps de build de 93 %, de 128,5 à 9 heures sur 56 pipelines. L'EU AI Act et l'ISO/IEC 42001 ont guidé la conception dès le départ. Je pilote feuille de route, risques, dépendances, planification des ressources, renouvellements de SoW et audits mensuels de conformité, et je rends des comptes aux parties prenantes de Cisco pour HCL. 18 ans en Linux, TCP/IP, C/C++, Python, Jenkins, Docker, builds multi-architectures et CI/CD ; je sais challenger les estimations et repérer les risques tôt. PMP, Google Generative AI Leader, AWS Certified AI Practitioner, AWS Certified Cloud Practitioner. Je recherche des postes de management senior et de direction de programmes techniques en delivery d'ingénierie dans l'UE.",
   achievements: [
     "Direction de quatre workstreams parallèles : Cisco Secured Linux (8 ingénieurs, 4 tech leads), support 24x7 (6 ingénieurs, 4 tech leads), transformation IA (65+ ingénieurs, 8 équipes) et demande de ressources (51 technical leads).",
     "Doublement de la facturation client sur Cisco Secured Linux en un an après la reprise du projet.",
@@ -383,7 +383,7 @@ export const cvFr = {
   ],
   additional: [
     "Projet personnel : système de trading algorithmique d'options en Python, avec signaux basés sur le RSI, gestion des stop-loss GTT, stops suiveurs et plafonds de perte quotidienne.",
-    "Recherche des postes de Senior Technical Program Manager et de leadership en gouvernance de l'IA dans l'UE ; disposé à déménager près du lieu de travail.",
+    "Recherche des postes de management senior et de direction de programmes techniques en delivery d'ingénierie dans l'UE, où la transformation IA fait partie du mandat ; disposé à déménager près du lieu de travail.",
   ],
 };
 

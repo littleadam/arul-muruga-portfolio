@@ -39,15 +39,16 @@ export default function Hero() {
           </p>
 
           <p className="hero-role">
-            Technical Project Manager <span aria-hidden="true">/</span> Group
-            Technical Architect <span aria-hidden="true">/</span> AI Transformation and Governance Leader
+            Senior Engineering &amp; Delivery Leader <span aria-hidden="true">/</span>
+            Technical Program Manager <span aria-hidden="true">/</span> Group
+            Technical Architect
           </p>
 
           <p className="hero-lede">
-            18 years leading enterprise-scale engineering transformation — from systems
-            architecture (Linux, TCP/IP, C/C++, Python) to AI-native delivery across eight teams.
-            I scale AI adoption across large engineering organizations with measurable outcomes,
-            strong governance (EU AI Act, ISO/IEC 42001), and full commercial accountability.
+            18 years in senior engineering management and delivery — from systems
+            architecture (Linux, TCP/IP, C/C++, Python) to leading large programs across eight teams.
+            I have delivered a successful AI transformation program with measurable outcomes and
+            governance built in (EU AI Act, ISO/IEC 42001), alongside client-facing delivery ownership.
           </p>
 
           <div className="hero-actions">
@@ -75,7 +76,7 @@ export default function Hero() {
           </div>
 
           <h2 className="panel-title">
-            Technical Project Manager | Group Technical Architect | AI Transformation and Governance Leader
+            Senior Engineering & Delivery Leader | Technical Program Manager | Group Technical Architect
           </h2>
           <p className="panel-org">
             HCL Technologies · Cisco Offshore Development Center

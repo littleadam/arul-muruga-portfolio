@@ -65,13 +65,13 @@ export default function Contact() {
           <Reveal className="contact-copy">
             <p className="eyebrow">09 — Contact</p>
             <h2 className="contact-title">
-              Ready to drive <em>AI at scale</em> for your business.
+              Ready to lead <em>engineering delivery</em> at scale.
             </h2>
             <p className="contact-lede">
-              Open to Technical Program Manager, Group Technical Architect and
-              AI Transformation leadership roles where AI adoption, engineering
-              productivity, and responsible governance need to translate into
-              measurable business outcomes.
+              Open to senior management and technical program leadership roles
+              in engineering delivery, where client outcomes, productivity and
+              responsible governance need to translate into measurable business
+              results — with AI transformation as proven experience.
             </p>
 
             <a
@@ -178,7 +178,7 @@ export function Footer() {
           <span>Chennai, India</span>
         </p>
         <p className="footer-role">
-          Technical Project Manager | Group Technical Architect | AI Transformation and Governance Leader
+          Senior Engineering & Delivery Leader | Technical Program Manager | Group Technical Architect
         </p>
         <a
           className="footer-site"
